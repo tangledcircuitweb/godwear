@@ -64,7 +64,7 @@
   "devDependencies": {
     "@biomejs/biome": "2.1.1",
     "@cloudflare/vite-plugin": "^1.2.3",
-    "@cloudflare/vitest-pool-workers": "^0.8.53",
+    "@cloudflare/vitest-pool-workers": "^0.8.71",
     "@cloudflare/workers-types": "^4.20240311.0",
     "@playwright/test": "^1.54.1",
     "@testing-library/jest-dom": "^6.6.3",
